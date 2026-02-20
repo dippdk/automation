@@ -1,19 +1,21 @@
+// Task 1 — Primitive data types
+
 // string
-const greeting = "Hello there!";
-console.log(greeting);
+const fullName = "Barbara Smith";
+console.log("fullName:", fullName);
 
 // number
-const age = 43;
-console.log(age);
+const userId = 253;
+console.log("userId:", userId);
 
 // boolean
 const signedForm = true;
-console.log(signedForm);
+console.log("signedForm:", signedForm);
 
-// null
+// null (value is intentionally empty / not selected yet)
 const maritalStatus = null;
-console.log(maritalStatus);
+console.log("maritalStatus:", maritalStatus);
 
-// undefined
+// undefined (not assigned yet)
 let userEmail;
-console.log(userEmail);
+console.log("userEmail:", userEmail);
